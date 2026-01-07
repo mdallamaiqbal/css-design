@@ -45,3 +45,157 @@
     font-size: 16px;
     margin-bottom: 32px;
 }
+
+#year{
+    margin: 130px 0;
+}
+#year .year-container{
+    max-width: 1072px;
+    width: 67%;
+    margin: 0 auto;
+    display: flex;
+    gap: 87px;
+    align-items: center;
+}
+.year-container .person-img{
+    max-width: 569px;
+}
+.year-container .year-heading h2{
+ max-width: 284px;
+ font-size: 40px;
+ color: #151414;
+ margin-bottom: 24px;
+}
+.year-container .year-heading p{
+ max-width: 416px;
+ color: #444343;
+ margin-bottom: 24px;
+ line-height: 16px;
+}
+.year-container .year-heading ul{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.year-container .year-heading ul li{
+    list-style: none;
+    color: #444343;
+    display: flex;
+    align-items: center;
+    gap:8px;
+}
+.year-container .year-heading ul li img{ 
+    width: 24px;
+}
+#plans,#mind{
+    margin-bottom: 130px;
+}
+#plans .plans-container{
+    max-width: 1140px;
+    width: 70%;
+    margin: 0 auto;
+}
+
+.plans-container h2{
+font-size: 40px;
+text-align: center;
+color: #151414;
+margin-bottom: 50px;
+}
+.plans-container .plan-box{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+.plan-box .plan-card img{
+width: 92px;
+margin-bottom: 18px;
+}
+.plan-box .plan-card h3{
+    font-size: 30px;
+    color: #151414;
+    margin-bottom: 16px;
+}
+.plan-box .plan-card p{
+    font-size: 25px;
+    font-weight: 500;
+    color: #444343;
+}
+#mind .mind-container{
+max-width: 1140px;
+width: 70%;
+margin: 0 auto;
+}
+
+.mind-container .mind-heading{
+    background: url("../images/gradient1.png"),url("../images/watch.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 8px;
+}
+.mind-heading h2{
+    color: #fff;
+    font-size: 40px;
+    max-width: 459px;
+   padding: 59px 0 24px 64px;
+}
+.mind-heading button{
+    margin-left: 64px;
+    margin-bottom: 59px;
+}
+footer{
+background-color: #151414;
+}
+
+footer .footer-container{
+ width: 70%;
+ max-width: 1140px;
+ margin: 0 auto;
+ display: flex;
+ justify-content: space-between;
+ padding: 130px 0;
+}
+.footer-container .future-heading h3{
+    font-size: 45px;
+    color: #f8f8f8;
+    margin-bottom: 16px;
+}
+.future-heading .pera{
+    max-width: 485px;
+    color: #fff;
+    line-height: 26px;
+    margin-bottom: 24px;
+}
+.future-heading .contact-details p{
+    margin-bottom: 16px;
+      color: #fff;
+}
+
+.future-heading .icon-logo img{
+    margin-top: 10px;
+    width: 47px;
+}
+.footer-container .subscribe h3{
+    font-size: 25px;
+    color: #fff;
+    font-weight: 600;
+    margin-bottom:31px ;
+}
+.subscribe input[type="email"]{
+    background-color: black;
+    width: 325px;
+    border-radius: 8px;
+    border: 1px solid white;
+    color: #fff;
+    font-size: 18px;
+    padding: 21px;
+    margin-bottom:16px;
+}
+.subscribe input[type="email"]::placeholder {
+    color: #fff;
+}
+.subscribe button{
+    background-color: #005FAC;
+    color: white;
+}
